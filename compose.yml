@@ -1,0 +1,7 @@
+services:
+  django-app:
+    build: .
+    container_name: django-docker
+    ports:
+      - "8000:8000"
+
